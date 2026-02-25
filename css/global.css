@@ -1,0 +1,254 @@
+:root {
+  /* =========================================
+     COLOR SYSTEM
+  ========================================= */
+  --color-primary: #4a3b32;
+  --color-primary-light: #6f4e37;
+  --color-secondary: #c5a065;
+  --color-secondary-dark: #a67c00;
+  --color-accent: #fdfae0;
+  --color-gold: #c19a6b;
+  --color-softBeige: #fdfbf7;
+
+  --text-main: #2c2c2c;
+  --text-light: #555555;
+  --text-white: #ffffff;
+
+  --bg-light: #fafafa;
+  --bg-warm: #f8f5f2;
+  --bg-dark: #1a1a1a;
+
+  --border-color: rgba(74, 59, 50, 0.1);
+
+  /* Keep px for shadow precision */
+  --shadow-xl:
+    0 2rem 2.5rem -0.5rem rgba(0, 0, 0, 0.1),
+    0 1rem 1rem -0.5rem rgba(0, 0, 0, 0.04);
+
+  /* =========================================
+     TYPOGRAPHY SYSTEM
+  ========================================= */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+
+  /* =========================================
+     SPACING SYSTEM (converted to rem)
+  ========================================= */
+  --spacing-section: 6.4rem;          /* 64px */
+  --spacing-section-desktop: 9.6rem;  /* 96px */
+}
+
+
+/* =========================================
+   CSS RESET
+========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+
+  /* 1rem = 10px for easier scaling */
+  font-size: 62.5%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background-color: var(--bg-light);
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   HEADINGS
+========================================= */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+
+/* =========================================
+   UTILITIES
+========================================= */
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.section {
+  padding: var(--spacing-section-desktop) 0;
+
+  /* 992px → 99.2rem */
+  @media (max-width: 99.2rem) {
+    padding: var(--spacing-section) 0;
+  }
+}
+
+.container {
+  width: 90%;
+
+  /* 1200px → 120rem */
+  max-width: 120rem;
+
+  margin-inline: auto;
+  padding: 0 1rem;
+}
+
+
+/* =========================================
+   COMPONENTS
+========================================= */
+.section-badge {
+  color: var(--color-gold);
+  text-transform: uppercase;
+
+  /* Keep px for branding precision */
+  letter-spacing: 2px;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+.btn {
+  display: inline-block;
+
+  /* 10px 32px → 1rem 3.2rem */
+  padding: 1rem 3.2rem;
+
+  /* Keep small radius in px for crisp edges */
+  border-radius: 2px;
+
+  font-weight: 700;
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+  border: 1px solid transparent;
+  cursor: pointer;
+
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--text-white);
+  border-color: var(--color-primary);
+
+  &:hover {
+    background-color: #fff;
+    color: var(--color-primary);
+  }
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #fff;
+  border-color: #fff;
+
+  &:hover {
+    background-color: #fff;
+    color: var(--color-primary);
+  }
+}
+
+.btn-gold {
+  background-color: var(--color-secondary);
+  color: var(--text-white);
+
+  &:hover {
+    background-color: var(--color-secondary-dark);
+  }
+}
+
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+.section-title {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  margin-top: 0.5rem;
+  position: relative;
+  color: var(--color-primary);
+
+  &::after {
+    content: '';
+    display: block;
+
+    /* 37.5px → 3.75rem */
+    width: 3.75rem;
+
+    /* Keep 2px precision line */
+    height: 2px;
+
+    background-color: var(--color-gold);
+    margin: 1rem auto 0;
+  }
+
+  /* 768px → 76.8rem */
+  @media (max-width: 76.8rem) {
+    font-size: 2.25rem;
+  }
+}
+
+.lead {
+  font-size: 1.125rem;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   BACKGROUNDS
+========================================= */
+.bg-warn {
+  background-color: var(--bg-warm);
+}
+
+.bg-dark {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+
+  h1,
+  h2,
+  h3 {
+    color: var(--color-accent);
+  }
+}

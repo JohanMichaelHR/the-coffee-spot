@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee Spot </title>
+    <meta name="description" content="A cozy coffee shop offering freshly brewed coffee, specialty drinks, and a warm atmosphere for coffee lovers.">
+    <!--Prefetch-->
+    <link rel="prefetch" href="course.html" as="document">
+    <!--Preload-->
+    <link rel="preload" href="./css/normalize.css" as="style">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <!--CDN font awesome-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--Css-->
+    <link rel="preload" href="./css/global.css" as="style">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="preload" href="./css/header.css" as="style">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="preload" href="./css/home.css" as="style">
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="preload" href="./css/footer.css" as="style">
+    <link rel="stylesheet" href="./css/footer.css">
+</head>
+<body>
+
+    <!--Header-->
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="logo" aria-label="The Coffee Spot - Home">
+          <img src="./images/logo.svg" alt="logo">
+          <span>The Coffee Spot</span>
+        </a>
+
+        <button class="btn-toggle" aria-label="open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="main-nav" aria-label="main nav">
+            <ul>
+              <li><a href="index.html" class="active">Home</a></li>
+              <li><a href="#">Menu</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+      </div>
+    </header>
+    <!--.End Header-->
+
+    <!--Menu Mobile-->
+    <div class="menu-responsive" aria-label="mobile menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+    <!--.End Menu Mobile-->
+
+    <main>
+      <!--Hero Section-->
+      <section class="hero-section">
+        <div class="hero-overlay">
+
+        </div>
+
+        <div class="container hero-content">
+            <span class="badge">Premium Specialty Coffee</span>
+            <h1>
+              The Art of Coffee in Every Bean
+            </h1>
+            <p class="lead">
+              Enjoy a unique experience with our carefully 
+              selected and artisan-roasted beans, 
+              crafted to awaken your senses.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="menu.html" class="btn btn-primary">Explore Our Menu</a>
+              <a href="about.html" class="btn btn-secondary">Discover Our Story</a>
+            </div>
+        </div>
+      </section>
+
+      <!--Intro Section-->
+      <section class="section intro-section">
+        <div class="container">
+          <div class="intro-grid">
+            <div class="intro-image">
+              <img src="./images/barista.jpg" alt="Baristas preparing coffee">
+            </div>
+
+            <div class="intro-text">
+              <h2>Passion for authenticity</h2>
+              <p>
+                The coffe Spot, we believe that a great coffee is more than just a drink; it’s a ritual. We work directly with local producers to bring you the freshest, highest-quality beans.
+              </p>
+              <p>
+                From roasting to your cup, we take care of every detail to ensure an unmatched flavor. 
+              </p>
+
+              <ul class="features-list">
+                <li>
+                  <i class="fa-solid fa-leaf"></i> 100% Organic Beans 
+                </li>
+                <li>
+                  <i class="fa-solid fa-mug-hot"></i> Artisanally Roasted Daily
+                </li>
+                <li>
+                  <i class="fa-solid fa-heart"></i> Cozy Atmosphere 
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Process Section-->
+      <section class="section process-section bg-dark" >
+        <div class="container">
+          <div class="text-center process-header">
+              <span class="section-badge">Our Journey</span>
+              <h2 class="section-title">From Bean to Cup</h2>
+          </div>
+
+          <div class="process-grid">
+            <!--card 1-->
+            <div class="process-card">
+              <div class="icon-container">
+                <i class="fa-solid fa-head-side-virus"></i>
+              </div>
+              <h3>1. Selection</h3>
+              <p>
+                We travel to coffee-growing regions to select beans with exceptional flavor profiles and sustainable practices.
+              </p>
+            </div>
+
+            <!--card 2-->
+            <div class="process-card">
+              <div class="icon-container">
+                <i class="fa-solid fa-head-side-virus"></i>
+              </div>
+              <h3>2. Roasting</h3>
+              <p>
+                We roast in small batches, carefully controlling temperature and time to highlight the natural sweetness and acidity of each variety.
+              </p>
+            </div>
+
+            <!--card 3-->
+            <div class="process-card">
+              <div class="icon-container">
+                <i class="fa-solid fa-head-side-virus"></i>
+              </div>
+              <h3>3. Brewing</h3>
+              <p>
+               Our expert baristas use precise techniques to ensure every cup is a sensory masterpiece.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Featured Menu-->
+      <section class="section bg-warm featured-section">
+        <div class="container text-center">
+          <h2 class="section-title">House Favorites</h2>
+
+          <div class="features-grid">
+            <!--Menu Card 1-->
+            <div class="featured-item">
+              <div class="img-container">
+                <img src="./images/products/cappuccino-italiano.png" alt="Italian Cappuccino">
+              </div>
+
+              <h3>Italian Cappuccino</h3>
+              <p>Perfect espresso with silky, textured milk.</p>
+              <span>$4.50</span>
+            </div>
+
+            <!--Menu Card 2-->
+            <div class="featured-item">
+              <div class="img-container">
+                <img src="./images/products/croissant.png" alt="Almond Croissant">
+              </div>
+
+              <h3>Almond Croissant</h3>
+              <p>Baked daily, crispy, sweet, and finished with the perfect touch of toasted almonds.</p>
+              <span>$3.75</span>
+            </div>
+
+            <!--Menu Card 3-->
+            <div class="featured-item">
+              <div class="img-container">
+                <img src="./images/products/cold-brew.png" alt="Cold Brew">
+              </div>
+
+              <h3>Cold Brew</h3>
+              <p>Cold-brewed for 24 hours to achieve a smooth, complex, and refreshing flavor.</p>
+              <span>$5.75</span>
+            </div>
+          </div>
+
+          <a href="menu.html" class="btn btn-gold spacing">View Full Menu</a>
+
+        </div>
+      </section>
+
+      <!--Gallery Section-->
+      <section class="section gallery-section">
+        <div class="container">
+          <div class="text-center gallery-header">
+            <span class="section-badge">Moments</span>
+            <h2 class="section-title">Moments Gallery</h2>
+          </div>
+
+          <div class="gallery-grid">
+            <!--Gallery 1-->
+            <div class="space-y-4 ">
+              <img src="./images/gallery/gallery-1.png" alt="Interior Coffe" class="img-small">
+              <img src="./images/gallery/gallery-2.png" alt="Gallery 2" class="img-large">
+            </div>
+            <!--Gallery 2-->
+            <div class="space-y-4 pt-8">
+              <img src="./images/gallery/gallery-3.png" alt="Interior Coffe" class="img-large">
+              <img src="./images/gallery/gallery-4.png" alt="Gallery 2" class="img-small">
+            </div>
+            <!--Gallery 3-->
+            <div class="space-y-4">
+              <img src="./images/gallery/gallery-5.png" alt="Interior Coffe" class="img-large">
+              <img src="./images/gallery/gallery-6.png" alt="Gallery 2" class="img-small">
+            </div>
+            <!--Gallery 4-->
+            <div class="space-y-4 pt-8">
+              <img src="./images/gallery/gallery-7.png" alt="Interior Coffe" class="img-large">
+              <img src="./images/gallery/gallery-8.png" alt="Gallery 2" class="img-small">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Testimonials Section-->
+      <section class="section testimonials-section bg-dark">
+        <div class="container testiomonials-container">
+          <i class="fa-solid fa-quote-left"></i>
+          <blockquote>
+            Without a doubt, the best coffee in the city. 
+            The atmosphere is perfect for working or relaxing, 
+            and the service is impeccable. The carrot cake is a must!
+          </blockquote>
+          <div class="author">
+            <div class="img-container">
+              <img src="./images/testimonial-1.png" alt="María González">
+            </div>
+
+            <span class="name">María González</span>
+            <span class="role">Frequent Customer</span>
+          </div>
+        </div>
+      </section>
+
+      <!--Testimonials Section-->
+      <section class="section newsletter-section">
+        <div class="overlay-texture"></div>
+
+        <div class="container newsletter-container">
+          <span class="section-badge">Stay connected with us.</span>
+          <h2 class="section-title">Join our community.</h2>
+          <p>
+            Subscribe for updates on our newest beans, barista workshops, 
+            and exclusive in-house events.
+          </p>
+
+          <form>
+            <input type="email" placeholder="Email address">
+            <button type="submit">Join now</button>
+          </form>
+
+          <p class="policy">
+            We respect your privacy. You can unsubscribe at any time.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-about">
+            <a href="index.html" class="logo" aria-label="The Coffee Spot">
+              <img src="./images/logo-dark.svg" alt="The Coffee Spot">
+              <span>The Coffee Spot</span>
+            </a>
+            <p>
+              Your favorite spot for specialty coffee, 
+              where every bean tells a story of passion and quality.
+            </p>
+
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="X">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="#">Menu</a>
+              </li>
+              <li>
+                <a href="#">About US</a>
+              </li>
+              <li>
+                <a href="#">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-contact">
+            <h3>Visit Us</h3>
+            <ul>
+              <li>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                123 Grano Street, Coffee City
+              </li>
+              <li>
+                <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                Lun - Vie: 7:00 - 20:00 | Sáb - Dom: 8:00 - 21:00
+              </li>
+              <li>
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                +1 (555) 123-4567
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 The Coffee Spot. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="./js/partials.js"></script>
+</body>
+</html>

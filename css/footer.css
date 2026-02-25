@@ -1,0 +1,108 @@
+.site-footer{
+    background-color: var(--bg-dark);
+    color: #aaa;
+    padding: 6.4rem 0 3.2rem; 
+    font-size: 1.4rem; 
+
+    .footer-grid{
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 4.8rem; 
+        margin-bottom: 4.8rem; 
+
+        @media (max-width: 99.2rem) { 
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 76.8rem) { 
+            grid-template-columns: 1fr;
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+            gap: 0.8rem; 
+            font-family: var(--font-heading);
+            font-size: 2.4rem; 
+            font-weight: 700;
+            color: var(--text-white);
+
+            img{
+                height: 4rem; 
+                width: auto;
+            }
+        }
+
+        .footer-col{
+            h3{
+                color: var(--color-secondary);
+                font-size: 2rem; 
+                margin-bottom: 2.4rem; 
+            }
+
+            p{
+                line-height: 1.8;
+                margin-bottom: 2.4rem; 
+            }
+
+            .footer-social{
+                display: flex;
+                gap: 1.6rem; /
+
+                a{
+                    width: 4rem; 
+                    height: 4rem;
+                    background-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 999rem;
+                    transition: all 0.3s ease;
+                    color: #fff;
+
+                    &:hover{
+                        background-color: var(--color-secondary);
+                        color: var(--bg-dark);
+                    }
+                }
+            }
+
+            .footer-links{
+                ul{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.2rem; 
+
+                    a{
+                        transition: all 0.3s ease;
+
+                        &:hover{
+                            color: var(--color-secondary);
+                            padding-left: 0.5rem; 
+                        }
+                    }
+                }
+            }
+
+            .footer-contact{
+                li{
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 1.6rem; 
+                    margin-bottom: 1.6rem; 
+                }
+
+                i{
+                    color: var(--color-secondary);
+                    margin-bottom: 0.5rem; 
+                }
+            }
+        }
+    }
+
+    .footer-bottom{
+        border-top: 0.1rem solid rgba(255, 255, 255, 0.1); 
+        padding-top: 3.2rem; 
+        text-align: center;
+    }
+}
