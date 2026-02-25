@@ -1,7 +1,5 @@
 # ☕ The Coffee Spot
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-Online-green?style=for-the-badge)](https://thecoffespot.netlify.app/)
-
 A modern and fully responsive coffee shop website built with semantic HTML, modular CSS architecture, and JavaScript.  
 This project emphasizes clean component structure, scalable styling practices, and responsive layout techniques to deliver a smooth user experience across all devices.
 
